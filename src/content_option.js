@@ -1,7 +1,7 @@
 const logotext = "Tarek Ben Zaied";
 const meta = {
     title: "Tarek Ben Zaied",
-    description: "I’m Tarek Ben Zaied, I’m Full stack devloper",
+    description: "Tarek Ben Zaied – Full Stack JavaScript developer (React, Node.js, MongoDB, MySQL) based in Longueuil, Québec.",
 };
 
 const introdata = {
