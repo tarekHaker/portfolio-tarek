@@ -7,32 +7,32 @@ const meta = {
 const introdata = {
     title: "Hi ! I’m Tarek Ben Zaied",
     animated: {
-        first: "I love coding",
-        second: "I code cool websites",
-        third: "I develop mobile apps",
+        first: "Occupational Therapist",
+        second: "Full Stack Web Developer",
+        third: "Based in Longueuil, Québec",
     },
-    description: "I am a skilled Full Stack Web Developer with expertise in React, CSS, HTML, JavaScript, jQuery, MongoDB, MySQL, and PostgreSQL. I specialize in creating dynamic and responsive web applications, leveraging my extensive project experience.",
+    description: "Occupational therapist with over 15 years of experience in rehabilitation, and Full Stack JavaScript web developer (React, Node.js, MongoDB, MySQL). I combine care for people with technical skills to build solutions that make everyday life easier.",
     your_img_url: "https://i.ibb.co/Twpd8Tv/tarekblack.png",
 };
 
 const dataabout = {
     title: "A bit about myself",
-    aboutme: "I'm Tarek Ben Zaied, a Full Stack JavaScript developer based in Longueuil, Québec. I build web applications with React, Node.js, MongoDB and MySQL, and I enjoy turning ideas into simple, useful tools. My background in healthcare taught me to listen to users, solve problems patiently and work well in a team. I speak Arabic, French and English, and I am open to opportunities in web development and IT support.",
+    aboutme: "I'm Tarek Ben Zaied, an occupational therapist and Full Stack JavaScript web developer. Occupational therapy is a health profession that helps people of all ages take part in the everyday activities that matter to them (self-care, work, school and leisure) after an illness, an injury or with a disability. Occupational therapists assess physical, cognitive and environmental barriers, then use rehabilitation, adapted techniques, assistive devices and home or workplace adaptations to restore independence. Its fields include pediatrics, neurology, musculoskeletal rehabilitation, geriatrics, mental health, ergonomics and home care. I practised occupational therapy in Tunisia and in Oman, and I now live in Canada, in Longueuil, Québec. In parallel, I trained as a Full Stack JavaScript developer, and I bring both worlds together: understanding people's needs and building clear, accessible web tools.",
 };
 const worktimeline = [{
-        jobtitle: "Portfolio Builder",
-        where: "Web app to create and publish a professional portfolio (MongoDB)",
-        date: "Personal project",
+        jobtitle: "Occupational Therapist",
+        where: "Tunisia",
+        date: "Home care and rehabilitation of people with neuromuscular diseases",
     },
     {
-        jobtitle: "TekStore",
-        where: "Full-stack online store for IT devices, with cart and admin panel",
-        date: "Full stack",
+        jobtitle: "Occupational Therapist",
+        where: "Oman",
+        date: "Rehabilitation of people with disabilities",
     },
     {
-        jobtitle: "BlissBazaar",
-        where: "E-commerce web app built with a team",
-        date: "Team project",
+        jobtitle: "Occupational Therapist & Web Developer",
+        where: "Canada",
+        date: "Based in Longueuil, Québec",
     },
 ];
 
@@ -67,12 +67,12 @@ const skills = [{
 ];
 
 const services = [{
-        title: "UI & UX Design",
-        description: "With a keen eye for detail and a strong sense of aesthetics, I excel in UI & UX Design. I ensure that applications are not only functional but also intuitive, user-friendly, and visually appealing.",
+        title: "Occupational Therapy",
+        description: "Functional assessment, rehabilitation and personalized intervention plans to help people regain independence in their daily activities: adapted techniques, assistive devices, home and workplace adaptations, and support for families and caregivers.",
     },
     {
-        title: "Mobile Apps",
-        description: "In the realm of Mobile Apps, I develop responsive and high-performing applications for various platforms. I focus on creating seamless user experiences and robust functionality to meet the needs of modern mobile users.",
+        title: "Web Development",
+        description: "Design and development of responsive full stack web applications with React, Node.js, MongoDB and MySQL, with a focus on simple, accessible interfaces that are easy for everyone to use.",
     }
    
 ];
