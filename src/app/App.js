@@ -9,6 +9,7 @@ import AppRoutes from "./routes";
 import Headermain from "../header";
 import AnimatedCursor  from "../hooks/AnimatedCursor";
 import "./App.css";
+import { LanguageProvider } from "../language";
 
 function _ScrollToTop(props) {
   const { pathname } = useLocation();
@@ -21,6 +22,7 @@ const ScrollToTop = withRouter(_ScrollToTop);
 
 export default function App() {
   return (
+    <LanguageProvider>
     <Router basename={process.env.PUBLIC_URL}>
       <div className="cursor__dot">
         <AnimatedCursor
@@ -37,5 +39,6 @@ export default function App() {
         <AppRoutes />
       </ScrollToTop>
     </Router>
+    </LanguageProvider>
   );
 }
