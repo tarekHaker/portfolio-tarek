@@ -11,7 +11,7 @@ const introdata = {
         second: "Full Stack Web Developer",
         third: "Based in Longueuil, Québec",
     },
-    description: "Occupational therapist with over 15 years of experience in rehabilitation, and Full Stack JavaScript web developer (React, Node.js, MongoDB, MySQL). I combine care for people with technical skills to build solutions that make everyday life easier.",
+    description: "Occupational therapist with over 15 years of experience in rehabilitation, and Full Stack JavaScript web developer (React, Node.js, MongoDB, MySQL). I combine my healthcare experience and my computer skills to build solutions that make everyday life easier.",
     your_img_url: "https://i.ibb.co/Twpd8Tv/tarekblack.png",
 };
 
@@ -22,12 +22,12 @@ const dataabout = {
 const worktimeline = [{
         jobtitle: "Occupational Therapist",
         where: "Tunisia",
-        date: "Home care and rehabilitation of people with neuromuscular diseases",
+        date: "Psychiatry (mental health) in a residential care setting",
     },
     {
         jobtitle: "Occupational Therapist",
         where: "Oman",
-        date: "Rehabilitation of people with disabilities",
+        date: "Pediatrics",
     },
     {
         jobtitle: "Rehabilitation Assistant",
