@@ -2,10 +2,11 @@ import React from "react";
 import "./style.css";
 import { Helmet, HelmetProvider } from "react-helmet-async";
 import Typewriter from "typewriter-effect";
-import { introdata, meta } from "../../content_option";
+import { useContent } from "../../language";
 import { Link } from "react-router-dom";
 
 export const Home = () => {
+  const { introdata, meta, t, lang } = useContent();
   return (
     <HelmetProvider>
       <section id="home" className="home">
@@ -25,6 +26,7 @@ export const Home = () => {
                 <h2 className="mb-1x">{introdata.title}</h2>
                 <h1 className="fluidz-48 mb-1x">
                   <Typewriter
+                    key={lang}
                     options={{
                       strings: [
                         introdata.animated.first,
@@ -49,7 +51,7 @@ export const Home = () => {
                   </Link> */}
                   <Link to="/contact">
                     <div id="button_h" className="ac_btn btn">
-                      Contact Me
+                      {t.contactMe}
                       <div className="ring one"></div>
                       <div className="ring two"></div>
                       <div className="ring three"></div>
