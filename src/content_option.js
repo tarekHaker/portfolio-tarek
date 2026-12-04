@@ -20,14 +20,14 @@ const dataabout = {
     aboutme: "I'm Tarek Ben Zaied, an occupational therapist and Full Stack JavaScript web developer. Occupational therapy is a health profession that helps people of all ages take part in the everyday activities that matter to them (self-care, work, school and leisure) after an illness, an injury or with a disability. Occupational therapists assess physical, cognitive and environmental barriers, then use rehabilitation, adapted techniques, assistive devices and home or workplace adaptations to restore independence. Its fields include pediatrics, neurology, musculoskeletal rehabilitation, geriatrics, mental health, ergonomics and home care. I practised occupational therapy in Tunisia and in Oman. In Canada, I work as a rehabilitation assistant in Longueuil, Québec. In parallel, I trained as a Full Stack JavaScript developer, and I bring both worlds together: understanding people's needs and building clear, accessible web tools.",
 };
 const worktimeline = [{
-        jobtitle: "Occupational Therapist",
+        jobtitle: "Occupational Therapist – Mental Health",
         where: "Tunisia",
-        date: "Psychiatry (mental health) in a residential care setting",
+        date: "Psychiatric residential care setting",
     },
     {
-        jobtitle: "Occupational Therapist",
+        jobtitle: "Occupational Therapist – Pediatrics",
         where: "Oman",
-        date: "Pediatrics",
+        date: "Child rehabilitation",
     },
     {
         jobtitle: "Rehabilitation Assistant",
