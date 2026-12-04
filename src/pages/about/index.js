@@ -35,19 +35,20 @@ export const About = () => {
             <h3 className="color_sec py-4">{t.experience}</h3>
           </Col>
           <Col lg="7">
-            <table className="table caption-top">
-              <tbody>
-                {worktimeline.map((data, i) => {
-                  return (
-                    <tr key={i}>
-                      <th scope="row">{data.jobtitle}</th>
-                      <td>{data.where}</td>
-                      <td>{data.date}</td>
-                    </tr>
-                  );
-                })}
-              </tbody>
-            </table>
+            <ul className="exp_list">
+              {worktimeline.map((data, i) => {
+                return (
+                  <li className="exp_item" key={i}>
+                    <h5 className="exp_role">{data.jobtitle}</h5>
+                    <p className="exp_meta">
+                      <span className="exp_place">{data.where}</span>
+                      <span className="exp_sep"> · </span>
+                      {data.date}
+                    </p>
+                  </li>
+                );
+              })}
+            </ul>
           </Col>
         </Row>
         <Row className="sec_sp">
