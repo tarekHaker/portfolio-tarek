@@ -17,27 +17,22 @@ const introdata = {
 
 const dataabout = {
     title: "A bit about myself",
-    aboutme: "I'm Tarek Ben Zaied, a Full Stack JavaScript developer based in Longueuil, Québec. I earned my Full Stack JavaScript Developer certificate from RBK (Rebootkamp) in 2024, where I built web applications with React, Node.js, MongoDB and MySQL. Before moving into tech, I worked for over 15 years as an occupational therapist in Tunisia and Oman, helping people regain their independence. That experience taught me to listen to users, solve problems patiently and work well in a team. I speak Arabic, French and English, and I am looking for opportunities in web development or IT support in the Greater Montréal area.",
+    aboutme: "I'm Tarek Ben Zaied, a Full Stack JavaScript developer based in Longueuil, Québec. I build web applications with React, Node.js, MongoDB and MySQL, and I enjoy turning ideas into simple, useful tools. My background in healthcare taught me to listen to users, solve problems patiently and work well in a team. I speak Arabic, French and English, and I am open to opportunities in web development and IT support.",
 };
 const worktimeline = [{
-        jobtitle: "Full Stack JavaScript Developer (certificate)",
-        where: "RBK – Rebootkamp (online bootcamp)",
-        date: "2024",
+        jobtitle: "Portfolio Builder",
+        where: "Web app to create and publish a professional portfolio (MongoDB)",
+        date: "Personal project",
     },
     {
-        jobtitle: "Occupational Therapist",
-        where: "Al-Aman Rehabilitation Center, Ministry of Social Development – Oman",
-        date: "2015 – 2024",
+        jobtitle: "TekStore",
+        where: "Full-stack online store for IT devices, with cart and admin panel",
+        date: "Full stack",
     },
     {
-        jobtitle: "Occupational Therapist",
-        where: "Association des myopathes de Tunisie (UTSS), La Manouba – Tunisia",
-        date: "2012 – 2015",
-    },
-    {
-        jobtitle: "Occupational Therapist",
-        where: "DomicAid – Tunisia",
-        date: "2008 – 2012",
+        jobtitle: "BlissBazaar",
+        where: "E-commerce web app built with a team",
+        date: "Team project",
     },
 ];
 
