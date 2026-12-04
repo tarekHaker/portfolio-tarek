@@ -16,23 +16,28 @@ const introdata = {
 };
 
 const dataabout = {
-    title: "abit about my self",
-    aboutme: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent quis dolor id ligula semper elementum feugiat pretium nulla. Nunc non commodo dolor. Nunc mollis dignissim facilisis. Morbi ut magna ultricies.",
+    title: "A bit about myself",
+    aboutme: "I'm Tarek Ben Zaied, a Full Stack JavaScript developer based in Longueuil, Québec. I earned my Full Stack JavaScript Developer certificate from RBK (Rebootkamp) in 2024, where I built web applications with React, Node.js, MongoDB and MySQL. Before moving into tech, I worked for over 15 years as an occupational therapist in Tunisia and Oman, helping people regain their independence. That experience taught me to listen to users, solve problems patiently and work well in a team. I speak Arabic, French and English, and I am looking for opportunities in web development or IT support in the Greater Montréal area.",
 };
 const worktimeline = [{
-        jobtitle: "Designer of week",
-        where: "YAdfi",
-        date: "2020",
+        jobtitle: "Full Stack JavaScript Developer (certificate)",
+        where: "RBK – Rebootkamp (online bootcamp)",
+        date: "2024",
     },
     {
-        jobtitle: "Designer of week",
-        where: "Jamalya",
-        date: "2019",
+        jobtitle: "Occupational Therapist",
+        where: "Al-Aman Rehabilitation Center, Ministry of Social Development – Oman",
+        date: "2015 – 2024",
     },
     {
-        jobtitle: "Designer of week",
-        where: "ALquds",
-        date: "2019",
+        jobtitle: "Occupational Therapist",
+        where: "Association des myopathes de Tunisie (UTSS), La Manouba – Tunisia",
+        date: "2012 – 2015",
+    },
+    {
+        jobtitle: "Occupational Therapist",
+        where: "DomicAid – Tunisia",
+        date: "2008 – 2012",
     },
 ];
 
