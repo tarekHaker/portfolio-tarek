@@ -17,7 +17,7 @@ const fr = {
       third: "À Longueuil, Québec",
     },
     description:
-      "Ergothérapeute avec plus de 15 ans d’expérience en réadaptation, et développeur web Full Stack JavaScript (React, Node.js, MongoDB, MySQL). J’allie le soin des personnes et les compétences techniques pour créer des solutions qui facilitent la vie quotidienne.",
+      "Ergothérapeute avec plus de 15 ans d’expérience en réadaptation, et développeur web Full Stack JavaScript (React, Node.js, MongoDB, MySQL). Je combine mon expérience en santé et mes compétences en informatique pour créer des solutions qui facilitent la vie quotidienne.",
   },
   dataabout: {
     title: "Un peu sur moi",
@@ -28,12 +28,12 @@ const fr = {
     {
       jobtitle: "Ergothérapeute",
       where: "Tunisie",
-      date: "Soutien à domicile et réadaptation de personnes atteintes de maladies neuromusculaires",
+      date: "Psychiatrie (santé mentale) dans un lieu de vie",
     },
     {
       jobtitle: "Ergothérapeute",
       where: "Oman",
-      date: "Réadaptation de personnes en situation de handicap",
+      date: "Pédiatrie",
     },
     {
       jobtitle: "Assistant en réadaptation",
