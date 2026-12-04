@@ -205,3 +205,14 @@
     margin-right: 10px;
     text-decoration: none;
 }
+.lang__button {
+    background: transparent;
+    border: 1px solid var(--text-color);
+    color: var(--text-color);
+    font-size: 0.9rem;
+    font-weight: 700;
+    line-height: 1;
+    padding: 6px 8px;
+    margin-right: 6px;
+    cursor: pointer;
+}
