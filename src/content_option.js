@@ -17,7 +17,7 @@ const introdata = {
 
 const dataabout = {
     title: "A bit about myself",
-    aboutme: "I'm Tarek Ben Zaied, an occupational therapist and Full Stack JavaScript web developer. Occupational therapy is a health profession that helps people of all ages take part in the everyday activities that matter to them (self-care, work, school and leisure) after an illness, an injury or with a disability. Occupational therapists assess physical, cognitive and environmental barriers, then use rehabilitation, adapted techniques, assistive devices and home or workplace adaptations to restore independence. Its fields include pediatrics, neurology, musculoskeletal rehabilitation, geriatrics, mental health, ergonomics and home care. I practised occupational therapy in Tunisia and in Oman, and I now live in Canada, in Longueuil, Québec. In parallel, I trained as a Full Stack JavaScript developer, and I bring both worlds together: understanding people's needs and building clear, accessible web tools.",
+    aboutme: "I'm Tarek Ben Zaied, an occupational therapist and Full Stack JavaScript web developer. Occupational therapy is a health profession that helps people of all ages take part in the everyday activities that matter to them (self-care, work, school and leisure) after an illness, an injury or with a disability. Occupational therapists assess physical, cognitive and environmental barriers, then use rehabilitation, adapted techniques, assistive devices and home or workplace adaptations to restore independence. Its fields include pediatrics, neurology, musculoskeletal rehabilitation, geriatrics, mental health, ergonomics and home care. I practised occupational therapy in Tunisia and in Oman. In Canada, I work as a rehabilitation assistant in Longueuil, Québec. In parallel, I trained as a Full Stack JavaScript developer, and I bring both worlds together: understanding people's needs and building clear, accessible web tools.",
 };
 const worktimeline = [{
         jobtitle: "Occupational Therapist",
@@ -30,9 +30,9 @@ const worktimeline = [{
         date: "Rehabilitation of people with disabilities",
     },
     {
-        jobtitle: "Occupational Therapist & Web Developer",
+        jobtitle: "Rehabilitation Assistant",
         where: "Canada",
-        date: "Based in Longueuil, Québec",
+        date: "Longueuil, Québec",
     },
 ];
 
