@@ -26,14 +26,14 @@ const fr = {
   },
   worktimeline: [
     {
-      jobtitle: "Ergothérapeute",
+      jobtitle: "Ergothérapeute – Santé mentale",
       where: "Tunisie",
-      date: "Psychiatrie (santé mentale) dans un lieu de vie",
+      date: "Lieu de vie en psychiatrie",
     },
     {
-      jobtitle: "Ergothérapeute",
+      jobtitle: "Ergothérapeute – Pédiatrie",
       where: "Oman",
-      date: "Pédiatrie",
+      date: "Réadaptation de l’enfant",
     },
     {
       jobtitle: "Assistant en réadaptation",
