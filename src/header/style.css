@@ -207,7 +207,7 @@
 }
 .lang__button {
     background: var(--bg-color);
-    border: 1px solid var(--text-color);
+    border: none;
     color: var(--text-color);
     font-size: 0.9rem;
     font-weight: 700;
