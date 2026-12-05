@@ -206,7 +206,7 @@
     text-decoration: none;
 }
 .lang__button {
-    background: transparent;
+    background: var(--bg-color);
     border: 1px solid var(--text-color);
     color: var(--text-color);
     font-size: 0.9rem;
