@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useState, useEffect, useRef } from "react";
 import * as emailjs from "emailjs-com";
 import "./style.css";
 import { Helmet, HelmetProvider } from "react-helmet-async";
@@ -6,7 +6,10 @@ import { Container, Row, Col, Alert } from "react-bootstrap";
 import { useContent } from "../../language";
 
 export const ContactUs = () => {
-  const { meta, contactConfig, t } = useContent();
+  const { meta, contactConfig, t, lang } = useContent();
+  const siteKey = contactConfig.RECAPTCHA_SITE_KEY;
+  const captchaBox = useRef(null);
+  const captchaId = useRef(null);
   const [formData, setFormdata] = useState({
     email: "",
     name: "",
@@ -17,8 +20,62 @@ export const ContactUs = () => {
     variant: "",
   });
 
+  // Load Google reCAPTCHA v2 and show the "I'm not a robot" box
+  useEffect(() => {
+    if (!siteKey) return;
+    const showBox = () => {
+      if (
+        captchaBox.current &&
+        captchaId.current === null &&
+        window.grecaptcha &&
+        window.grecaptcha.render
+      ) {
+        captchaId.current = window.grecaptcha.render(captchaBox.current, {
+          sitekey: siteKey,
+        });
+      }
+    };
+    if (window.grecaptcha && window.grecaptcha.render) {
+      showBox();
+      return;
+    }
+    window.onRecaptchaLoad = showBox;
+    if (!document.getElementById("recaptcha-script")) {
+      const script = document.createElement("script");
+      script.id = "recaptcha-script";
+      script.src = `https://www.google.com/recaptcha/api.js?onload=onRecaptchaLoad&render=explicit&hl=${lang}`;
+      script.async = true;
+      script.defer = true;
+      document.body.appendChild(script);
+    }
+  }, [siteKey, lang]);
+
+  const resetCaptcha = () => {
+    if (siteKey && window.grecaptcha && captchaId.current !== null) {
+      window.grecaptcha.reset(captchaId.current);
+    }
+  };
+
   const handleSubmit = (e) => {
     e.preventDefault();
+
+    let captchaToken = "";
+    if (siteKey) {
+      captchaToken =
+        window.grecaptcha && captchaId.current !== null
+          ? window.grecaptcha.getResponse(captchaId.current)
+          : "";
+      if (!captchaToken) {
+        setFormdata({
+          ...formData,
+          alertmessage: t.captcha,
+          variant: "danger",
+          show: true,
+        });
+        return;
+      }
+    }
+
     setFormdata((prevState) => ({ ...prevState, loading: true }));
 
     const templateParams = {
@@ -27,6 +84,9 @@ export const ContactUs = () => {
       to_name: contactConfig.YOUR_EMAIL,
       message: formData.message,
     };
+    if (captchaToken) {
+      templateParams["g-recaptcha-response"] = captchaToken;
+    }
 
     emailjs
       .send(
@@ -38,6 +98,7 @@ export const ContactUs = () => {
       .then(
         (result) => {
           console.log(result.text);
+          resetCaptcha();
           setFormdata({
             email: "",
             name: "",
@@ -50,6 +111,7 @@ export const ContactUs = () => {
         },
         (error) => {
           console.log(error.text);
+          resetCaptcha();
           setFormdata({
             ...formData,
             loading: false,
@@ -153,6 +215,7 @@ export const ContactUs = () => {
                 required
               ></textarea>
               <br />
+              {siteKey ? <div ref={captchaBox} className="mb-3"></div> : null}
               <Row>
                 <Col lg="12" className="form-group">
                   <button className="btn ac_btn" type="submit">

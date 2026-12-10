@@ -70,6 +70,7 @@ const ui = {
     sending: "Sending...", sent: "Email sent successfully!",
     failed: "Failed to send!", followMe: "Follow Me", switchTo: "FR",
     switchLabel: "Voir le site en français",
+    captcha: "Please check the box \u201cI'm not a robot\u201d.",
   },
   fr: {
     home: "Accueil", about: "À propos", contact: "Contact", aboutMe: "À propos de moi",
@@ -79,6 +80,7 @@ const ui = {
     sending: "Envoi...", sent: "Courriel envoyé avec succès !",
     failed: "L’envoi a échoué !", followMe: "Suivez-moi", switchTo: "EN",
     switchLabel: "View the site in English",
+    captcha: "Veuillez cocher la case « Je ne suis pas un robot ».",
   },
 };
 
