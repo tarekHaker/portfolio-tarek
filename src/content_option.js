@@ -152,7 +152,7 @@ const contactConfig = {
     YOUR_USER_ID: "H1DTVXbXxYU82J7Ts",
     // reCAPTCHA v2 ("I'm not a robot" checkbox) site key from https://www.google.com/recaptcha/admin
     // Leave empty to turn the captcha off.
-    RECAPTCHA_SITE_KEY: "",
+    RECAPTCHA_SITE_KEY: "6Lcys0QuAAAAACNZxwbyn_2xpy2B43pvqWGuzzJj",
 };
 
 const socialprofils = {
