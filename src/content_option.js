@@ -1,3 +1,4 @@
+import tarekImg from "./assets/images/tarekblack.png";
 const logotext = "Tarek Ben Zaied";
 const meta = {
     title: "Tarek Ben Zaied",
@@ -12,7 +13,7 @@ const introdata = {
         third: "Based in Longueuil, Québec",
     },
     description: "Occupational therapist with over 15 years of experience in rehabilitation, and Full Stack JavaScript web developer (React, Node.js, MongoDB, MySQL). I combine my healthcare experience and my computer skills to build solutions that make everyday life easier.",
-    your_img_url: "https://i.ibb.co/Twpd8Tv/tarekblack.png",
+    your_img_url: tarekImg,
 };
 
 const dataabout = {
