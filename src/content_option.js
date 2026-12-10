@@ -150,6 +150,9 @@ const contactConfig = {
     YOUR_SERVICE_ID: "service_ks91nrh",
     YOUR_TEMPLATE_ID: "template_5xn422e",
     YOUR_USER_ID: "H1DTVXbXxYU82J7Ts",
+    // reCAPTCHA v2 ("I'm not a robot" checkbox) site key from https://www.google.com/recaptcha/admin
+    // Leave empty to turn the captcha off.
+    RECAPTCHA_SITE_KEY: "",
 };
 
 const socialprofils = {
