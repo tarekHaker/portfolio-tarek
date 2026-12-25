@@ -42,7 +42,7 @@ export const About = () => {
                     <h5 className="exp_role">{data.jobtitle}</h5>
                     <p className="exp_meta">
                       <span className="exp_place">{data.where}</span>
-                      <span className="exp_sep"> · </span>
+                      {data.date && <span className="exp_sep"> · </span>}
                       {data.date}
                     </p>
                   </li>

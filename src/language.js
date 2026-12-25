@@ -6,7 +6,7 @@ const fr = {
   meta: {
     ...en.meta,
     description:
-      "Tarek Ben Zaied – ergothérapeute et développeur web Full Stack JavaScript (React, Node.js, MongoDB, MySQL) à Longueuil, Québec.",
+      "Tarek Ben Zaied – ergothérapeute et développeur web Full Stack JavaScript (React, Node.js, MongoDB, MySQL).",
   },
   introdata: {
     ...en.introdata,
@@ -14,7 +14,6 @@ const fr = {
     animated: {
       first: "Ergothérapeute",
       second: "Développeur web Full Stack",
-      third: "À Longueuil, Québec",
     },
     description:
       "Ergothérapeute avec plus de 15 ans d’expérience en réadaptation, et développeur web Full Stack JavaScript (React, Node.js, MongoDB, MySQL). Je combine mon expérience en santé et mes compétences en informatique pour créer des solutions qui facilitent la vie quotidienne.",
@@ -38,7 +37,7 @@ const fr = {
     {
       jobtitle: "Assistant en réadaptation",
       where: "Canada",
-      date: "Longueuil, Québec",
+      date: "",
     },
   ],
   services: [

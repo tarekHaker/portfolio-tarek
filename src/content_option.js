@@ -2,7 +2,7 @@ import tarekImg from "./assets/images/tarekblack.png";
 const logotext = "Tarek Ben Zaied";
 const meta = {
     title: "Tarek Ben Zaied",
-    description: "Tarek Ben Zaied – Full Stack JavaScript developer (React, Node.js, MongoDB, MySQL) based in Longueuil, Québec.",
+    description: "Tarek Ben Zaied – Full Stack JavaScript developer (React, Node.js, MongoDB, MySQL).",
 };
 
 const introdata = {
@@ -10,7 +10,6 @@ const introdata = {
     animated: {
         first: "Occupational Therapist",
         second: "Full Stack Web Developer",
-        third: "Based in Longueuil, Québec",
     },
     description: "Occupational therapist with over 15 years of experience in rehabilitation, and Full Stack JavaScript web developer (React, Node.js, MongoDB, MySQL). I combine my healthcare experience and my computer skills to build solutions that make everyday life easier.",
     your_img_url: tarekImg,
@@ -33,7 +32,7 @@ const worktimeline = [{
     {
         jobtitle: "Rehabilitation Assistant",
         where: "Canada",
-        date: "Longueuil, Québec",
+        date: "",
     },
 ];
 
